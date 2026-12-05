@@ -1,0 +1,9 @@
+{
+  "name": "Catatan Perjalanan Inspiratif – Dusun Pagerjurang",
+  "short_name": "Catatan Pagerjurang",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#1d3a2b",
+  "lang": "id"
+}

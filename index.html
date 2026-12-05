@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catatan Perjalanan Pagerjurang</title>
+<meta name="description" content="Kompilasi kisah perjalanan hidup petani dan peternak Dusun Pagerjurang, Ngawen, Gunungkidul.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d3a2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, respectful, unhurried — a village story book, read on a phone.
+   IDEA: a rantau journal — each life drawn as a road leaving the hills and coming home.
+   PICTURE: a CC BY-SA landscape photo of a Gunungkidul village, credited on the image.
+   COLOUR and TYPE: teak-leaf green field, limestone white page, dry-season sun gold; Newsreader + Source Sans 3.
+   LAYOUT: one reading column, hanging years on a timeline, sticky chapter links on wide screens. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f6f5f0,#0f1813);--ink:light-dark(#1c211d,#e8ebe5);--muted:light-dark(#566057,#a5b0a6);
+ --line:light-dark(#dad9cf,#26362c);--card:light-dark(#ffffff,#15221a);
+ --green:light-dark(#1d3a2b,#0b1610);--leaf:light-dark(#2f5c44,#7fb394);--sun:#e3a23b;--sunink:light-dark(#8a5a0e,#efbd6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:720px;margin-inline:auto}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--card);padding:8px 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#isi">Lewati ke isi</a>
+<div id="prog" aria-hidden="true"></div>
+
+<style>
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--sun);z-index:10}
+.hero{background:var(--green);color:#f3f1e8;position:relative}
+.hero .top{max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) clamp(20px,3vw,40px);display:grid;gap:18px}
+.hero .place{margin:0;font-size:15px;color:#cfe0d2}
+.hero h1{font-size:clamp(36px,6vw,68px);line-height:1.04;max-width:16ch}
+.hero .side{display:grid;gap:18px}
+@media(min-width:900px){.hero .top{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:end;column-gap:56px}.hero .place{grid-column:1/-1}}
+.hero .sub{margin:0;max-width:56ch;color:#dfe7de;font-size:18px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 0;padding:0;list-style:none}
+.stats li{font-size:15px;color:#cfe0d2}.stats b{display:block;font:600 26px/1.1 Newsreader,Georgia,serif;color:#fff}
+.cta{justify-self:start;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--sun);color:#1c1608;font-weight:600;text-decoration:none}
+.photo{position:relative;margin:0;height:clamp(240px,46vh,480px);background:linear-gradient(180deg,#2f5c44,#1d3a2b)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.photo::before{content:"";position:absolute;inset:0 0 auto;height:30%;background:linear-gradient(#1d3a2b,transparent);pointer-events:none}
+.photo figcaption{position:absolute;right:0;bottom:0;max-width:100%;padding:6px 12px;font-size:13px;line-height:1.4;color:#f3f1e8;background:rgba(15,24,19,.72);border-top-left-radius:8px}
+.photo figcaption a{color:#f3f1e8}
+</style>
+<header class="hero">
+ <div class="top">
+  <p class="place">Dusun Pagerjurang · Ngawen · Gunungkidul · DIY</p>
+  <h1>Catatan perjalanan inspiratif</h1>
+  <div class="side">
+  <p class="sub">Kisah warga yang merantau, jatuh bangun, lalu pulang dan kembali menekuni tanah kelahiran.</p>
+  <ul class="stats"><li><b>6</b>narasumber</li><li><b>52–76</b>tahun usia</li><li><b>1968–2026</b>rentang kisah</li></ul>
+  <a class="cta" href="#kisah">Mulai membaca</a>
+  </div>
+ </div>
+ <figure class="photo">
+  <img src="img/hero.jpg" width="960" height="540" alt="Perbukitan hijau dan pohon kelapa di sebuah desa di Gunungkidul" decoding="async" fetchpriority="high">
+  <figcaption>Lanskap sebuah desa di Gunungkidul. Foto: <a href="https://commons.wikimedia.org/wiki/File:A_view_of_Gunungkidul_landscape_in_nearby_village.jpg">PaPa PaPaRoony</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.id">CC BY-SA 4.0</a>, via Wikimedia Commons (dipotong)</figcaption>
+ </figure>
+</header>
+
+<style>
+.chap{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chap .scroll{display:flex;gap:4px;overflow-x:auto;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);scrollbar-width:none}
+.chap a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--muted);white-space:nowrap}
+.chap a:hover{color:var(--ink)}.chap a.on{background:var(--green);color:#f3f1e8}
+@media(max-width:900px){.chap{position:static}}
+</style>
+<nav class="chap" aria-label="Bab"><div class="scroll"><a href="#pendahuluan">Pendahuluan</a><a href="#kisah">Daftar kisah</a><a href="#supriyanto">Pak Supriyanto</a><a href="#rosadi">Pak Rosadi</a><a href="#rustam">Pak Rustam</a><a href="#mukiyo">Pak Mukiyo</a><a href="#tugiman">Pak Tugiman</a><a href="#suharno">Pak Suharno</a><a href="#penutup">Penutup</a></div></nav>
+
+<main id="isi">
+<style>
+.intro p{font:500 clamp(20px,2.4vw,24px)/1.5 Newsreader,Georgia,serif;margin:0 0 1em}
+.intro p:first-child::first-letter{float:left;font-size:3.4em;line-height:.9;padding:6px 10px 0 0;color:var(--leaf)}
+.sect{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.hint{color:var(--muted);margin:0 0 24px}
+</style>
+<section class="band intro" id="pendahuluan" aria-labelledby="h-intro"><div class="wrap">
+ <h2 class="sect" id="h-intro">Pendahuluan</h2>
+ <p>Perkembangan peradaban di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta, tidak terlepas dari peran orang-orang terdahulu. Di pelosok Yogyakarta, pada tanah yang berupa lanskap kering dan panas, tersimpan catatan perjalanan yang inspiratif. Para warga dusun berani merintis dan memulai perjalanan hidup dengan bermodalkan tekad untuk menulis masa depan Dusun Pagerjurang.</p><p>Tulisan ini merangkai kompilasi cerita warga Dusun Pagerjurang, Ngawen, yang sebagian di antaranya sudah bekerja sejak era kepresidenan Soeharto. Kisah-kisah di dalamnya tidak hanya tentang bertani dan beternak, tetapi juga tentang bertahan hidup, menerima keterbatasan, dan berani memulai dengan segala yang ada.</p><p>Kompilasi kisah ini bukan sekadar catatan cerita, melainkan gambaran kehidupan masyarakat Pagerjurang. Di dalamnya, kita akan menemukan kisah keberanian, pengorbanan yang sunyi, dan harapan yang terus ada di tengah segala keterbatasan.</p>
+</div></section>
+
+<style>
+.people{background:var(--card);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;max-width:1240px;margin:0 auto}
+.people .head{max-width:1240px;margin:0 auto 22px}
+.card{display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--bg);text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-2px);border-color:var(--leaf)}
+.mono{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#1d3a2b;box-shadow:0 0 0 1px var(--line);color:var(--sun);font:600 24px/1 Newsreader,Georgia,serif}
+.mono.big{width:76px;height:76px;font-size:36px}
+.cbody{display:grid;gap:3px}.cbody strong{font:600 21px/1.2 Newsreader,Georgia,serif}
+.nick{font-weight:500;color:var(--muted);font-size:.8em}
+.cmeta{font-size:15px;color:var(--muted)}.cpath{font-size:14px;color:var(--sunink)}
+.dest{max-width:1240px;margin:36px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 48px}
+.dest h3{font-size:26px;margin-bottom:6px}.dest p{margin:0;color:var(--muted)}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.bars li{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;align-items:center;gap:4px 12px}
+.dn{font-weight:600}.dc{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.bar{height:12px;border-radius:6px;background:color-mix(in srgb,var(--leaf) 15%,transparent)}.bar span{display:block;height:100%;border-radius:6px;background:var(--leaf)}
+.who{grid-column:2/4;font-size:14px;color:var(--muted)}
+@media(max-width:720px){.dest{grid-template-columns:1fr}.bars li{grid-template-columns:6em minmax(0,1fr) 1.5em}}
+</style>
+<section class="band people" id="kisah" aria-labelledby="h-kisah">
+ <div class="head"><h2 class="sect" id="h-kisah">Enam kisah, satu kampung halaman</h2><p class="hint">Pilih salah satu nama untuk membaca kisahnya.</p></div>
+ <div class="grid">
+<a class="card" href="#supriyanto">
+  <span class="mono" aria-hidden="true">S</span>
+  <span class="cbody"><strong>Pak Supriyanto</strong> <span class="nick">“Pak Supri”</span>
+  <span class="cmeta">Petani dan peternak · lahir ± 1950 · 76 tahun</span>
+  <span class="cpath">Pagerjurang → Temanggung → Pagerjurang</span></span></a>
+<a class="card" href="#rosadi">
+  <span class="mono" aria-hidden="true">R</span>
+  <span class="cbody"><strong>Pak Rosadi</strong> <span class="nick">“Pak Ros”</span>
+  <span class="cmeta">Petani dan peternak · lahir ± 1974 · 52 tahun</span>
+  <span class="cpath">Pagerjurang → Temanggung → Klaten → Jakarta → Cemper, Klaten → Sukoharjo → Pagerjurang</span></span></a>
+<a class="card" href="#rustam">
+  <span class="mono" aria-hidden="true">R</span>
+  <span class="cbody"><strong>Pak Rustam</strong>
+  <span class="cmeta">Petani · lahir ± 1969 · 57 tahun</span>
+  <span class="cpath">Pagerjurang → Klaten → Pagerjurang → Jakarta ⇄ Pagerjurang</span></span></a>
+<a class="card" href="#mukiyo">
+  <span class="mono" aria-hidden="true">M</span>
+  <span class="cbody"><strong>Pak Mukiyo</strong>
+  <span class="cmeta">Petani · lahir ± 1965 · 61 tahun</span>
+  <span class="cpath">Pagerjurang → Jakarta → Pagerjurang</span></span></a>
+<a class="card" href="#tugiman">
+  <span class="mono" aria-hidden="true">T</span>
+  <span class="cbody"><strong>Pak Tugiman</strong>
+  <span class="cmeta">Petani · lahir ± 1969 · 57 tahun</span>
+  <span class="cpath">Pagerjurang → Jatinom, Klaten → Jakarta → Pagerjurang → Jakarta → Pagerjurang</span></span></a>
+<a class="card" href="#suharno">
+  <span class="mono" aria-hidden="true">S</span>
+  <span class="cbody"><strong>Pak Suharno</strong> <span class="nick">“Pak Dukun”</span>
+  <span class="cmeta">Petani dan peternak · lahir ± 1950 · 76 tahun</span>
+  <span class="cpath">Pagerjurang → Klaten → Pagerjurang</span></span></a>
+ </div>
+ <div class="dest">
+  <div><h3>Ke mana mereka merantau</h3><p>Keenam narasumber pernah meninggalkan Pagerjurang untuk bekerja di daerah lain, lalu kembali ke kampung halaman. Angka menunjukkan berapa narasumber yang pernah bekerja di tiap daerah.</p></div>
+  <ul class="bars">
+<li><span class="dn">Klaten</span><span class="bar"><span style="width:67%"></span></span><span class="dc">4</span>
+<span class="who">Pak Rosadi, Pak Rustam, Pak Tugiman, Pak Suharno</span></li>
+<li><span class="dn">Jakarta</span><span class="bar"><span style="width:67%"></span></span><span class="dc">4</span>
+<span class="who">Pak Rosadi, Pak Rustam, Pak Mukiyo, Pak Tugiman</span></li>
+<li><span class="dn">Temanggung</span><span class="bar"><span style="width:33%"></span></span><span class="dc">2</span>
+<span class="who">Pak Supriyanto, Pak Rosadi</span></li>
+<li><span class="dn">Sukoharjo</span><span class="bar"><span style="width:17%"></span></span><span class="dc">1</span>
+<span class="who">Pak Rosadi</span></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.story{border-bottom:1px solid var(--line)}.story>*{max-width:720px;margin-inline:auto}
+.shead{display:flex;gap:18px;align-items:flex-start;margin-bottom:18px}
+.kicker{margin:0 0 4px;color:var(--leaf);font-weight:600;font-size:15px}
+.story h2{font-size:clamp(32px,5vw,48px)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 0}.facts div{display:flex;gap:6px;font-size:15px}
+.facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:600;white-space:nowrap}
+.route{list-style:none;display:flex;flex-wrap:wrap;gap:8px 0;padding:12px 0;margin-block:0 10px;border-block:1px dashed var(--line)}
+.route li{display:flex;align-items:center;font-size:15px}
+.route li+li::before{content:"";width:22px;height:0;border-top:2px dotted var(--sun);margin:0 6px}
+.route li{padding:0}.route li.home{font-weight:600;color:var(--leaf)}
+.lead p{margin:0 0 1em}
+.timeline{list-style:none;padding:0;margin:26px auto 0;position:relative}
+.timeline::before{content:"";position:absolute;left:5.6em;top:8px;bottom:8px;width:2px;background:var(--line)}
+.step{display:grid;grid-template-columns:5em minmax(0,1fr);gap:0 1.6em;padding-bottom:10px;position:relative}
+.step::after{content:"";position:absolute;left:calc(5.6em - 5px);top:9px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--leaf)}
+.yr{font:600 17px/1.5 Newsreader,Georgia,serif;color:var(--sunink);text-align:right;padding-right:.4em;font-variant-numeric:tabular-nums}
+.step h3{font-size:22px;margin:2px 0 8px}.sbody p{margin:0 0 1em}
+.sign .dated,.dated{font-style:italic;color:var(--muted);margin:8px 0 0}
+.sign{padding-left:6.6em}
+.up{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:var(--leaf);font-weight:600;text-decoration:none}
+@media(max-width:600px){.timeline::before{left:6px}.step{grid-template-columns:1fr;padding-left:28px}.step::after{left:1px}
+ .yr{text-align:left;padding:0}.yr.dot{display:none}.sign{padding-left:28px}.mono.big{width:56px;height:56px;font-size:26px}}
+</style>
+<article class="story band" id="supriyanto" aria-labelledby="h-supriyanto">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">S</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani dan peternak</p>
+   <h2 id="h-supriyanto">Pak Supriyanto <span class="nick">“Pak Supri”</span></h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1950</dd></div><div><dt>Usia</dt><dd>76 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani dan peternak</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Temanggung</li><li class="home">Pagerjurang</li></ol>
+ <div class="lead"><p>Supriyanto, yang akrab disapa Pak Supri, lahir sekitar tahun 1950 dan kini berusia 76 tahun. Beliau adalah petani dan peternak yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani dan beternak. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr">1968</span><div class="sbody"><h3>Merantau ke Temanggung</h3><p>Pada usia 18 tahun, sekitar tahun 1968, Pak Supri merantau ke Temanggung. Di sana ia berjualan mainan dan sesekali bertani. Ia tidak menetap sepenuhnya; setiap tiga sampai empat bulan sekali ia pulang ke Dusun Pagerjurang sambil menanam tembakau, karena pada masa itu petani tembakau masih diperbolehkan menjual hasil panennya di pasaran.</p><p>Pak Supri menghabiskan sekitar 35 tahun di Temanggung. Selama itu ia berjualan mainan dan menanam padi, yang menurutnya pada masa itu hasilnya melimpah dan petaninya sejahtera. Sambil bekerja, ia mengumpulkan modal untuk bekal bertani dan beternak di kampung halaman. Setelah 35 tahun, ia pulang dan menjadi petani sekaligus pengusaha ternak.</p></div></li><li class="step"><span class="yr">1968–1995</span><div class="sbody"><h3>Merasakan kejayaan petani</h3><p>Pada masa usia produktifnya, sekitar tahun 1968–1995, Pak Supri bekerja di era Orde Baru di bawah pemerintahan Presiden Soeharto. Menurut ceritanya, petani dan peternak pada masa itu sangat sejahtera. Dukungan yang diterima besar, mulai dari pupuk, kompos, dan pakan ternak hingga lahan yang menguntungkan bagi usaha pertanian.</p><p>Program swasembada pangan yang digalakkan saat itu juga membuat permintaan beras sangat tinggi, sehingga para petani meraup keuntungan besar. Dari keuntungan tersebut, Pak Supri mampu membeli lahan dan pekarangan untuk tempat tinggal sekaligus lahan beternak.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Melewati dua zaman perkembangan</h3><p>Dari kecil hingga kini, Pak Supri menekuni dunia pertanian dan peternakan, sehingga ia telah menyaksikan perubahan di kedua sektor itu. Semasa kecil, ia bertani dan beternak hanya dengan ilmu yang diwariskan turun-temurun. Seiring kemajuan zaman dan teknologi, ia mendapat penyuluhan dari dinas pertanian serta kunjungan mahasiswa KKN. Dari mereka, Pak Supri yang semula hanya mengandalkan ilmu turun-temurun kini mempelajari cara bertani dan beternak yang lebih modern.</p></div></li><li class="step"><span class="yr">2026</span><div class="sbody"><h3>Kehidupan Pak Supri saat ini</h3><p>Memasuki tahun 2026, Pak Supri berusia 76 tahun. Meski tubuhnya tidak sekuat dahulu dan hasil kerjanya tidak seproduktif masa muda, ia tetap bertani dan beternak setiap pagi dan sore, walaupun hidupnya sudah terbilang makmur. Semangatnya tidak pernah padam. Ia juga kerap terlibat dalam kegiatan kampung, seperti kerja bakti dan acara di masjid.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 21 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+<article class="story band" id="rosadi" aria-labelledby="h-rosadi">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">R</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani dan peternak</p>
+   <h2 id="h-rosadi">Pak Rosadi <span class="nick">“Pak Ros”</span></h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1974</dd></div><div><dt>Usia</dt><dd>52 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani dan peternak</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Temanggung</li><li class="">Klaten</li><li class="">Jakarta</li><li class="">Cemper, Klaten</li><li class="">Sukoharjo</li><li class="home">Pagerjurang</li></ol>
+ <div class="lead"><p>Rosadi, yang akrab disapa Pak Ros, lahir sekitar tahun 1974 dan kini berusia 52 tahun. Beliau adalah petani dan peternak yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani dan beternak. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr">1988</span><div class="sbody"><h3>Memulai di Temanggung</h3><p>Pada usia 14 tahun, sekitar tahun 1988, Pak Ros mulai bekerja di Temanggung sebagai buruh roti. Di usia semuda itu, ia sudah bertekad memulai dari bawah. Namun, masa kerjanya di sana tidak lama. Pada sekitar tahun 1989, ia memutuskan pergi untuk mencari pengalaman baru yang lebih luas.</p></div></li><li class="step"><span class="yr">1989</span><div class="sbody"><h3>Menjadi tukang rongsok di Klaten</h3><p>Pada pertengahan tahun 1989, Pak Ros memulai perjalanan keduanya sebagai tukang rongsok di Klaten. Pekerjaan ini pun hanya sebentar. Pada tahun 1990, ia melanjutkan perjalanan ke Jakarta demi mimpi yang lebih besar.</p></div></li><li class="step"><span class="yr">1990</span><div class="sbody"><h3>Merantau ke Jakarta</h3><p>Pada usia 16 tahun, sekitar tahun 1990, Pak Ros berangkat ke Jakarta untuk membantu saudara sepupunya berjualan gulai di Kebayoran. Setiap pukul 03.00 pagi, ia sudah mulai bekerja, mulai dari menyiapkan bahan dan peralatan hingga membantu memasak. Namun, ia tidak lama di Jakarta karena kondisi ekonomi yang mulai memburuk, terutama di kota-kota besar.</p></div></li><li class="step"><span class="yr">1992</span><div class="sbody"><h3>Pindah ke Cemper, Klaten</h3><p>Melihat kondisi ekonomi di ibu kota yang kian melemah, Pak Ros memilih meninggalkan Jakarta. Pada tahun 1992, saat berusia 18 tahun, ia kembali ke Klaten. Kali ini ia tidak lagi menjadi tukang rongsok, melainkan buruh genteng tanah liat di daerah bernama Cemper. Sambil bekerja, ia mengumpulkan modal untuk bertani dan beternak.</p><p>Masa kerjanya di Klaten pun singkat. Pada tahun 1994, ia memutuskan pindah ke Sukoharjo, yang lebih dekat dengan Dusun Pagerjurang, tempat ia dibesarkan, sehingga ia dapat sambil bertani dan beternak.</p></div></li><li class="step"><span class="yr">1994</span><div class="sbody"><h3>Dilanjutkan di Sukoharjo</h3><p>Di Sukoharjo, Pak Ros bekerja sebagai buruh genteng tanah liat, seperti di Klaten. Setiap tiga bulan sekali ia pulang untuk bertani di sawah dan beternak. Di masa inilah ia merasakan puncak kejayaan: upahnya berlebih untuk dijadikan modal, dan ia memiliki kebun untuk bertani serta lahan untuk beternak.</p><p>Masa itu juga bertepatan dengan era kepresidenan Soeharto, ketika program swasembada sedang gencar digalakkan untuk para petani. Dengan upah yang lebih dan dukungan modal yang sangat menguntungkan, Pak Ros benar-benar merasakan masa kejayaan tersebut.</p></div></li><li class="step"><span class="yr">2022</span><div class="sbody"><h3>Mengalami kecelakaan</h3><p>Tahun 2022 menjadi tahun yang sangat sulit bagi Pak Ros. Ia terjatuh saat mengantar sayuran ke pasar dan mengalami patah tulang. Akibatnya, ia tidak dapat berjualan dan harus dirawat inap di rumah sakit selama berbulan-bulan. Kakinya dijahit dan dipasangi pen, sehingga ia tidak lagi dapat berjalan dengan baik.</p></div></li><li class="step"><span class="yr">2026</span><div class="sbody"><h3>Kehidupan saat ini</h3><p>Kehidupan Pak Ros saat ini sudah jauh membaik. Kecelakaan itu tidak membuatnya patah semangat. Pada tahun 2026, ia kembali bertani dan beternak, meskipun tidak sejaya dahulu. Ia sudah merasakan naik turunnya kehidupan. Kini ia memiliki seorang cucu yang tinggal di Kalimantan. Di kampung, Pak Ros dikenal banyak orang dan kerap terlibat dalam kegiatan warga, seperti kerja bakti.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 21 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+<article class="story band" id="rustam" aria-labelledby="h-rustam">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">R</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani</p>
+   <h2 id="h-rustam">Pak Rustam</h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1969</dd></div><div><dt>Usia</dt><dd>57 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Klaten</li><li class="home">Pagerjurang</li><li class="">Jakarta ⇄ Pagerjurang</li></ol>
+ <div class="lead"><p>Rustam, yang akrab disapa Pak Rustam, lahir sekitar tahun 1969 dan kini berusia 57 tahun. Beliau adalah petani yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Putus sekolah di bangku SMP</h3><p>Saat duduk di kelas 2 SMP, Pak Rustam terpaksa berhenti sekolah karena kendala biaya. Pada masa itu, ia bukan berasal dari keluarga yang berada.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Bertekad ke Klaten</h3><p>Berhenti sekolah bukan akhir dari segalanya bagi Pak Rustam. Tanpa pikir panjang, ia memutuskan merantau ke Klaten. Menurutnya, pada masa itu lapangan kerja bagi buruh masih sangat banyak, apalagi di era kepemimpinan Soeharto, dan kesejahteraan buruh pun terjaga.</p></div></li><li class="step"><span class="yr">1997–1998</span><div class="sbody"><h3>Kembali ke kampung halaman</h3><p>Krisis moneter pada 1997–1998 menjadi kabar buruk bagi para petani dan buruh. Nilai rupiah merosot tajam dan lapangan kerja bagi buruh berkurang sedikit demi sedikit. Menurut Pak Rustam, sejak berakhirnya masa pemerintahan Soeharto, kesejahteraan buruh dan petani menurun drastis. Harga kebutuhan pokok naik, subsidi bagi petani berkurang, dan lapangan kerja bagi buruh makin sempit dari tahun ke tahun.</p><p>Kondisi ekonomi yang kian memburuk itulah yang membuat Pak Rustam pulang ke kampung halaman. Di sana ia kembali menjadi petani, seperti yang dulu dilakukannya sejak kecil.</p></div></li><li class="step"><span class="yr">2002–kini</span><div class="sbody"><h3>Kehidupan saat ini</h3><p>Saat ini, Pak Rustam bekerja sebagai petani di kampung halaman sekaligus buruh bangunan di Jakarta. Sejak tahun 2002 hingga sekarang, setiap beberapa bulan sekali ia bolak-balik antara Yogyakarta dan Jakarta untuk bekerja.</p><p>Keberhasilan Pak Rustam terlihat dari keberhasilannya menyekolahkan anak-anaknya di Jakarta. Kisahnya menjadi perjalanan yang menginspirasi: dari seseorang yang putus sekolah karena kendala biaya, hingga mampu menyekolahkan anak-anaknya.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 24 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+<article class="story band" id="mukiyo" aria-labelledby="h-mukiyo">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">M</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani</p>
+   <h2 id="h-mukiyo">Pak Mukiyo</h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1965</dd></div><div><dt>Usia</dt><dd>61 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Jakarta</li><li class="home">Pagerjurang</li></ol>
+ <div class="lead"><p>Mukiyo, yang akrab disapa Pak Mukiyo, lahir sekitar tahun 1965 dan kini berusia 61 tahun. Beliau adalah petani yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Tidak diizinkan melanjutkan sekolah</h3><p>Ketika hendak masuk SMP, Pak Mukiyo tidak diizinkan melanjutkan sekolah. Sebagai anak sulung, ia harus membantu menghidupi adik-adiknya dengan bertani di sawah, sehingga ia harus mengubur mimpinya untuk bersekolah.</p><p>Pada masa itu, pendidikan belum dianggap penting bagi anak-anak. Anak-anak langsung bekerja membantu orang tua di sawah, terlebih bagi seorang anak pertama seperti Pak Mukiyo yang mau tidak mau harus menjadi tumpuan bagi adik-adiknya.</p></div></li><li class="step"><span class="yr">1980</span><div class="sbody"><h3>Mencari pengalaman di ibu kota</h3><p>Pada tahun 1980, saat berusia sekitar 15 tahun, Pak Mukiyo mulai mencari pengalaman di Jakarta sebagai buruh bangunan. Di sana ia terkejut melihat gemerlap ibu kota yang jauh berbeda dari kampung halamannya: gedung-gedung pencakar langit dan lampu-lampu yang menyala selama 24 jam.</p><p>Namun, ia juga melihat sisi lain Jakarta yang sesak dan tak pernah tenang. Jalanan selalu macet, banyak orang bekerja dari pagi hingga malam tanpa henti, dan persaingan demi mencari keuntungan terasa keras. Bagi Pak Mukiyo, Jakarta adalah kota yang keras. Karena itu, ia hanya bertahan sekitar delapan tahun sebelum memutuskan pulang. Baginya, hidup di kampung terasa lebih ringan dan tenteram.</p></div></li><li class="step"><span class="yr">1988</span><div class="sbody"><h3>Kembali ke kampung halaman</h3><p>Setelah merasakan hiruk pikuk ibu kota, Pak Mukiyo pulang ke kampung halaman sekitar tahun 1988 dan kembali menjadi petani seperti pada masa kecilnya. Di kampung, ia memperoleh banyak program dari pemerintah, terlebih karena saat itu Presiden Soeharto sedang menggalakkan program swasembada yang sangat menguntungkan petani. Pak Mukiyo memanfaatkannya untuk membeli kebutuhan modal pertanian, seperti pupuk.</p><p>Pada masa itu, Pak Mukiyo termasuk petani yang sejahtera karena keuntungan dari bertani mampu mencukupi kebutuhan sehari-hari.</p></div></li><li class="step"><span class="yr">2006</span><div class="sbody"><h3>Bergabung dengan kelompok tani</h3><p>Setelah menekuni pertanian sejak tahun 1988, pada tahun 2006 Pak Mukiyo memutuskan bergabung dengan kelompok tani. Di sana, ia mendapat banyak penyuluhan dari dinas pertanian dan mahasiswa KKN. Dari yang semula petani tradisional, ia berubah menjadi petani modern berkat ilmu yang dibawa oleh dinas pertanian dan mahasiswa KKN.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Diangkat menjadi ketua kelompok tani</h3><p>Berkat kegigihannya, Pak Mukiyo diberi amanah menjadi ketua kelompok tani di kampung halamannya. Ia dipercaya karena dinilai mampu mengemban amanah dari lurah dan dinas pertanian untuk memajukan pertanian di Dusun Pagerjurang.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Tantangan sebagai ketua kelompok tani</h3><p>Menjadi ketua kelompok tani tidaklah mudah. Pak Mukiyo menghadapi sejumlah tantangan. Pertama, masalah air. Dusun Pagerjurang kekurangan air, termasuk untuk pengairan, karena wilayahnya kering. Kedua, modal untuk membeli pupuk dan kompos. Sebagian besar penduduk adalah petani kecil yang kesulitan mendapatkan dana untuk keperluan tersebut. Ketiga, masalah edukasi. Banyak anggota kelompok tani masih menggunakan cara tradisional, sehingga Pak Mukiyo cukup kesulitan mengajak mereka beralih ke cara bertani yang modern.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 25 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+<article class="story band" id="tugiman" aria-labelledby="h-tugiman">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">T</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani</p>
+   <h2 id="h-tugiman">Pak Tugiman</h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1969</dd></div><div><dt>Usia</dt><dd>57 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Jatinom, Klaten</li><li class="">Jakarta</li><li class="home">Pagerjurang</li><li class="">Jakarta</li><li class="home">Pagerjurang</li></ol>
+ <div class="lead"><p>Tugiman, yang akrab disapa Pak Tugiman, lahir sekitar tahun 1969 dan kini berusia 57 tahun. Beliau adalah petani yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Tidak diizinkan melanjutkan sekolah</h3><p>Ketika hendak masuk SMP, Pak Tugiman tidak diizinkan melanjutkan sekolah. Sebagai anak sulung, ia harus membantu menghidupi adik-adiknya dengan bertani di sawah, sehingga ia harus mengubur mimpinya untuk bersekolah.</p><p>Pada masa itu, pendidikan belum dianggap penting bagi anak-anak. Anak-anak langsung bekerja membantu orang tua di sawah, terlebih bagi seorang anak pertama seperti Pak Tugiman yang mau tidak mau harus menjadi tumpuan bagi adik-adiknya.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Merantau ke Klaten</h3><p>Tidak dapat melanjutkan sekolah bukan berarti semuanya berakhir. Setelah tamat sekolah dasar, Pak Tugiman mencoba mencari pengalaman di Klaten. Di perantauan, ia tidak membawa modal sedikit pun. Yang ia bawa hanyalah semangat dan tekad untuk menyambung hidup dan menjadi lebih baik.</p></div></li><li class="step"><span class="yr">1982</span><div class="sbody"><h3>Menjadi tukang kerupuk</h3><p>Pekerjaan pertama Pak Tugiman di perantauan adalah menjadi tukang kerupuk pada tahun 1982 di daerah Jatinom, Kabupaten Klaten. Ia membantu seluruh prosesnya, mulai dari penjemuran dan penggorengan hingga pengantaran kerupuk dari warung ke warung dengan sepeda ontel.</p><p>Pekerjaan dimulai pagi hari, saat matahari terbit. Kerupuk harus dijemur dari pagi hingga sore agar tidak keras dan dapat mengembang saat digoreng. Malam harinya, ia membantu menggoreng kerupuk yang sudah dijemur seharian. Setelah digoreng dan dikemas, kerupuk siap diantar dari warung ke warung selepas subuh.</p></div></li><li class="step"><span class="yr">1983</span><div class="sbody"><h3>Menjadi buruh sembako</h3><p>Pak Tugiman hanya setahun menjadi tukang kerupuk. Pada tahun 1983, ia beralih menjadi buruh sembako, membantu bekerja dari pagi hingga malam selepas isya. Namun, pekerjaan ini pun hanya dijalaninya selama setahun sebelum ia mencari pekerjaan lain.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Mengalami kecelakaan kerja</h3><p>Setelah berhenti menjadi buruh sembako, Pak Tugiman sempat bekerja di pabrik rokok Sempurna. Namun, ia hanya sebentar bekerja di sana karena mengalami kecelakaan kerja yang membuatnya harus berhenti.</p></div></li><li class="step"><span class="yr">1986</span><div class="sbody"><h3>Mencoba peruntungan di ibu kota</h3><p>Kecelakaan itu tidak membuat Pak Tugiman patah semangat. Pada tahun 1986, ia mencoba peruntungan di Jakarta. Di sana ia menjajal berbagai pekerjaan, mulai dari buruh bangunan dan penjual roti hingga penjual kue lapis.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Menjadi buruh bangunan</h3><p>Di Jakarta, Pak Tugiman memulai perantauannya sebagai buruh bangunan di daerah Pulomas. Namun, ia hanya bertahan setahun sebelum memutuskan mencoba pengalaman lain.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Menjadi penjual roti</h3><p>Setelah itu, Pak Tugiman menjadi penjual roti di daerah Cempaka Utara. Ia ditugaskan di bagian distribusi, mengantarkan roti dari Cempaka Utara ke Jakarta Barat. Namun, pekerjaan ini pun tidak berlangsung lama, dan ia memutuskan untuk berjualan kue lapis.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Menjadi penjual kue lapis</h3><p>Pak Tugiman kemudian berjualan sendiri. Ia membuat kue lapis di tempat tinggalnya, lalu menyalurkannya ke Jakarta Barat. Namun, lagi-lagi usaha itu tidak bertahan lama karena Indonesia dilanda krisis moneter, terutama di Jakarta sebagai ibu kota dan pusat perekonomian. Mau tidak mau, ia pulang ke Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta, tempat ia dibesarkan.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Gagal berjualan kue lapis di kampung</h3><p>Setelah pulang akibat krisis moneter, Pak Tugiman mencoba berjualan kue lapis seperti yang ia lakukan di Jakarta. Namun, usahanya tidak berjalan baik karena permintaan di kampung sangat kecil. Setelah setahun, ia memutuskan tidak meneruskannya.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Mencoba peruntungan kembali di Jakarta</h3><p>Setelah gagal di kampung halaman, Pak Tugiman kembali mencoba berjualan kue lapis di Jakarta. Namun, hasilnya tidak sesuai harapan. Tidak lama kemudian, ia berhenti dan kembali pulang ke kampung halaman.</p></div></li><li class="step"><span class="yr">2006</span><div class="sbody"><h3>Menjadi penjual pisang</h3><p>Setelah beberapa kali gagal berjualan kue lapis, Pak Tugiman mencari ide baru. Pada tahun 2006, ia mencoba menjual pisang hasil panen dari kebunnya. Di luar dugaan, permintaan pisang tersebut sangat tinggi dan datang dari seluruh Kabupaten Gunungkidul. Dari keuntungan berjualan pisang itu, ia mengumpulkan modal untuk bertani dan beternak.</p></div></li><li class="step"><span class="yr">2006–2020</span><div class="sbody"><h3>Fokus bertani dan beternak</h3><p>Pak Tugiman berjualan pisang dari tahun 2006 hingga 2020, sebelum pandemi COVID-19. Selama 14 tahun itu, keuntungan yang ia kumpulkan akhirnya cukup untuk modal bertani dan beternak, lalu ia memutuskan menjadi petani dan peternak. Kini, di tahun 2026, Pak Tugiman fokus bertani dan beternak di kampung halamannya.</p><p>Dari seseorang yang tidak dapat melanjutkan sekolah dan berkali-kali mengalami kegagalan, kesabarannya akhirnya berbuah manis.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 25 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+<article class="story band" id="suharno" aria-labelledby="h-suharno">
+ <header class="shead">
+  <span class="mono big" aria-hidden="true">S</span>
+  <div>
+   <p class="kicker">Cerita perjalanan seorang petani dan peternak</p>
+   <h2 id="h-suharno">Pak Suharno <span class="nick">“Pak Dukun”</span></h2>
+   <dl class="facts"><div><dt>Lahir</dt><dd>± 1950</dd></div><div><dt>Usia</dt><dd>76 tahun</dd></div><div><dt>Pekerjaan</dt><dd>Petani dan peternak</dd></div></dl>
+  </div>
+ </header>
+ <ol class="route" aria-label="Jejak rantau"><li class="home">Pagerjurang</li><li class="">Klaten</li><li class="home">Pagerjurang</li></ol>
+ <div class="lead"><p>Suharno, yang akrab disapa Pak Dukun, lahir sekitar tahun 1950 dan kini berusia 76 tahun. Beliau adalah petani dan peternak yang tinggal di Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Perjalanannya bermula sejak kecil, ketika ia membantu orang tuanya bertani dan beternak. Sepulang sekolah, ia membantu ayahnya berkebun di sawah, menanam, dan memotong rumput. Saat libur sekolah, ia ikut ke sawah dan mengurus ternak setiap pagi dan sore.</p></div>
+ <ol class="timeline"><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Tidak diizinkan melanjutkan sekolah</h3><p>Ketika hendak masuk SMP, Pak Suharno tidak diizinkan melanjutkan sekolah. Sebagai anak sulung, ia harus membantu menghidupi adik-adiknya dengan bertani di sawah, sehingga ia harus mengubur mimpinya untuk bersekolah.</p><p>Pada masa itu, pendidikan belum dianggap penting bagi anak-anak. Anak-anak langsung bekerja membantu orang tua di sawah, terlebih bagi seorang anak pertama seperti Pak Suharno yang mau tidak mau harus menjadi tumpuan bagi adik-adiknya.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Merantau ke Klaten</h3><p>Tidak dapat melanjutkan sekolah tidak membuat Pak Suharno patah semangat. Setelah lulus SD, ia merantau ke Klaten dan bekerja sebagai petani. Ia menghabiskan sekitar 35 tahun di sana dan menanam padi, yang menurutnya pada masa itu hasilnya melimpah dan petaninya sejahtera.</p><p>Sambil bertani, ia mengumpulkan modal untuk bekal bertani dan beternak di kampung halaman. Setelah 35 tahun bekerja di Klaten, Pak Suharno pulang dan menjadi petani sekaligus pengusaha ternak.</p></div></li><li class="step"><span class="yr">1968–1995</span><div class="sbody"><h3>Merasakan kejayaan petani</h3><p>Pada masa usia produktifnya, sekitar tahun 1968–1995, Pak Suharno bekerja di era Orde Baru di bawah pemerintahan Presiden Soeharto. Menurut ceritanya, petani dan peternak pada masa itu sangat sejahtera. Dukungan yang diterima besar, mulai dari pupuk, kompos, dan pakan ternak hingga lahan yang menguntungkan bagi usaha pertanian.</p><p>Program swasembada pangan yang digalakkan saat itu juga membuat permintaan beras sangat tinggi, sehingga para petani meraup keuntungan besar. Dari keuntungan tersebut, Pak Suharno mampu membeli lahan dan pekarangan untuk tempat tinggal sekaligus lahan beternak.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Melewati dua zaman perkembangan</h3><p>Dari kecil hingga kini, Pak Suharno menekuni dunia pertanian dan peternakan, sehingga ia telah menyaksikan perubahan di kedua sektor itu. Semasa kecil, ia bertani dan beternak hanya dengan ilmu yang diwariskan turun-temurun. Seiring kemajuan zaman dan teknologi, ia mendapat penyuluhan dari dinas pertanian serta kunjungan mahasiswa KKN. Dari mereka, Pak Suharno yang semula hanya mengandalkan ilmu turun-temurun kini mempelajari cara bertani dan beternak yang lebih modern.</p></div></li><li class="step"><span class="yr">2026</span><div class="sbody"><h3>Kehidupan Pak Suharno saat ini</h3><p>Memasuki tahun 2026, Pak Suharno berusia 76 tahun. Meski tubuhnya tidak sekuat dahulu dan hasil kerjanya tidak seproduktif masa muda, ia tetap bertani dan beternak setiap pagi dan sore, walaupun hidupnya sudah terbilang makmur. Semangatnya tidak pernah padam. Ia juga kerap terlibat dalam kegiatan kampung, seperti kerja bakti dan acara di masjid.</p></div></li><li class="step"><span class="yr dot" aria-hidden="true"></span><div class="sbody"><h3>Melewati berbagai era kepresidenan</h3><p>Sejak lahir hingga kini, Pak Suharno telah melewati berbagai era kepemimpinan presiden Indonesia. Ia mengalami masa Presiden Soekarno, ketika Indonesia masih menata pemerintahan dan banyak persoalan bermunculan. Kemudian ia merasakan masa Presiden Soeharto, ketika pembangunan digencarkan, mulai dari pendidikan, swasembada, hingga ketenagakerjaan.</p><p>Berikutnya, pada masa Presiden Habibie, ia merasakan peralihan teknologi yang berkembang pesat. Setelah itu, ia terus menjalani masa-masa kepemimpinan presiden berikutnya, hingga era Presiden Prabowo saat ini.</p></div></li><li class="sign"><p class="dated">Yogyakarta, 28 November 2026</p></li></ol>
+ <a class="up" href="#kisah">Kembali ke daftar kisah ↑</a>
+</article>
+
+<style>
+.outro{background:var(--green);color:#f3f1e8}
+.outro p{font:500 clamp(20px,2.4vw,24px)/1.5 Newsreader,Georgia,serif;margin:0 0 1em;color:#e7ece4}
+.outro h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px;color:#fff}
+.auth{margin-top:28px;padding-top:18px;border-top:1px solid #3d5c4a;font-size:16px;color:#cfe0d2}
+.auth b{color:#fff}
+</style>
+<section class="band outro" id="penutup" aria-labelledby="h-out"><div class="wrap">
+ <h2 id="h-out">Penutup</h2>
+ <p>Keenam kisah dalam tulisan ini menunjukkan bahwa kesejahteraan tidak datang dengan sendirinya. Dari merantau ke kota, jatuh bangun dalam usaha, hingga kembali menekuni tanah kelahiran, para narasumber bertahan, menerima keterbatasan, dan berani memulai lagi dengan segala yang ada.</p><p>Kisah mereka bukan hanya catatan tentang bertani dan beternak, melainkan gambaran keberanian, pengorbanan yang sunyi, dan harapan yang tidak pernah padam di Dusun Pagerjurang.</p>
+ <p class="auth" style="font:16px/1.6 'Source Sans 3',system-ui,sans-serif">Penulis: <b>Aufi Belinda Yumna &amp; Dimas Arya Kusuma</b></p>
+</div></section>
+</main>
+
+<style>
+footer{padding:28px max(5vw,16px) 40px;font-size:15px;color:var(--muted);text-align:center}
+#top{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--sun);color:#1c1608;font-size:22px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+#top.show{opacity:1;pointer-events:auto}
+@media print{.chap,#top,#prog,.cta,.photo,.up{display:none}.hero,.outro{background:none;color:#000}.hero *,.outro *{color:#000!important}}
+</style>
+<footer><p style="margin:0 0 8px"><a href="https://pagerjurang.github.io/website/" style="color:var(--leaf);font-weight:600">Kunjungi website Dusun Pagerjurang →</a></p>Program KKN-PPM UGM 2026 · Dusun Pagerjurang, Kecamatan Ngawen, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta</footer>
+<button id="top" type="button" aria-label="Kembali ke atas">↑</button>
+
+<script>
+{
+ const prog=document.getElementById('prog'),top=document.getElementById('top');
+ const links=[...document.querySelectorAll('.chap a')];
+ const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ let ticking=false;
+ const onScroll=()=>{
+  const h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+  prog.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+  top.classList.toggle('show',h.scrollTop>700);
+  let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  const on=links[cur];
+  if(on&&window.innerWidth>900){const sc=on.parentElement,l=on.offsetLeft-sc.clientWidth/2+on.clientWidth/2;if(Math.abs(sc.scrollLeft-l)>40)sc.scrollTo({left:l})}
+  ticking=false;
+ };
+ window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+ top.addEventListener('click',()=>window.scrollTo({top:0}));
+ onScroll();
+ if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+}
+</script>
+</body>
+</html>
